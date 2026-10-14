@@ -1,0 +1,73 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 751 >>
+stream
+BT
+/F1 10 Tf
+50 740 Td
+14 TL
+(DISTRIBUTED RAG PLATFORM ARCHITECTURE SPECIFICATION) '
+(Document Version: 2.4 | Cloud Engineering Team) '
+() '
+(SECTION 1.0 - HIGH-LEVEL ARCHITECTURE) '
+(The platform provides asynchronous, scalable document ingestion and hybrid retrieval.) '
+(Raw documents are uploaded via FastAPI to Amazon S3 storage and registered in DynamoDB with QUEUED status.) '
+() '
+(SECTION 2.0 - DYNAMODB STATE MACHINE) '
+(The state machine governs document lifecycle using optimistic locking:) '
+(The document transitions through QUEUED, PROCESSING, DONE, and FAILED states, with support for) '
+(RETRYING and DELETING using optimistic locking.) '
+(Duplicate ingestion attempts are detected idempotently, preventing redundant processing.) '
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 732 >>
+stream
+BT
+/F1 10 Tf
+50 740 Td
+14 TL
+(SECTION 3.0 - WORKER QUEUE & RETRY POLICY) '
+(Workers run as stateless containers on AWS ECS Fargate, polling messages from an Amazon SQS queue.) '
+(Workers apply exponential backoff starting at 2 seconds up to 30 seconds for failed tasks,) '
+(and automatically route poisoned messages to the Dead-Letter Queue \(DLQ\) after 3 retries.) '
+() '
+(SECTION 4.0 - HYBRID RETRIEVAL AND RERANKING) '
+(Hybrid retrieval fuses dense vector similarity from Pinecone \(weight 0.5\),) '
+(lexical keyword matching via Okapi BM25 \(weight 0.3\), and multi-hop graph relations from Neo4j \(weight 0.2\).) '
+(Top candidates are filtered and re-scored using contextual cross-encoders before Bedrock LLM generation.) '
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000001125 00000 n 
+0000001251 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2034
+%%EOF

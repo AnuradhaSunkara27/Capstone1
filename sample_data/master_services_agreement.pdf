@@ -1,0 +1,82 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 1005 >>
+stream
+BT
+/F1 10 Tf
+50 740 Td
+14 TL
+(MASTER SERVICES AGREEMENT) '
+(Effective Date: January 15, 2025) '
+(Parties: Apex Enterprise Solutions Inc. \(Provider\) and Meridian Health Systems LLC \(Client\).) '
+() '
+(SECTION 1.0 - SCOPE OF SERVICES) '
+(Provider shall deliver cloud-native infrastructure automation, distributed data ingestion pipelines,) '
+(and retrieval-augmented generation systems as detailed in subsequent Statements of Work \(SOW\).) '
+() '
+(SECTION 2.0 - COMPENSATION AND PAYMENT) '
+(Client agrees to remit payment within 45 days of receipt of undisputed monthly invoices.) '
+(Late balances shall accrue interest at 1.5% per month.) '
+() '
+(SECTION 3.0 - CONFIDENTIALITY AND DATA PROTECTION) '
+(Each party agrees to maintain proprietary confidential information in strict confidence.) '
+(Provider agrees to redact all Personally Identifiable Information \(PII\) before vector indexing.) '
+(Contact Legal Counsel: Attorney Robert Vance, email: rvance@meridianhealth.com, phone: 555-432-8765.) '
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 976 >>
+stream
+BT
+/F1 10 Tf
+50 740 Td
+14 TL
+(SECTION 4.0 - TERM AND TERMINATION) '
+(Section 4.1: The initial term shall be twenty-four \(24\) months from the Effective Date.) '
+(Section 4.2 - Termination: Either party may terminate the Master Services Agreement without cause) '
+(by providing at least 30 days prior written notice to the other party.) '
+(Section 4.3: Immediate termination applies upon material breach uncured after 15 business days.) '
+() '
+(SECTION 8.0 - LIMITATION OF LIABILITY) '
+(The total aggregate liability for indemnification and breach of warranty under this Agreement) '
+(shall not exceed $1,000,000 or the total fees paid by Client in the prior 12 months.) '
+(Neither party shall be liable for indirect, punitive, or consequential damages.) '
+() '
+(SECTION 9.0 - GOVERNING LAW AND ARBITRATION) '
+(This Agreement is governed by the laws of the State of Delaware. Any dispute shall be settled) '
+(via binding arbitration administered in Wilmington, Delaware.) '
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000001380 00000 n 
+0000001506 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2533
+%%EOF
